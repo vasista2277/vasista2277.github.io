@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vasista2277.github.io/kriyaavid-seo-site/sitemap.xml
